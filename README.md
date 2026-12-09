@@ -18,6 +18,8 @@
 
 ## Visualización de 2019
 
+![Animación mensual de temperatura, salinidad y corrientes superficiales simuladas frente al norte de Chile durante 2019](ChileNorte_2019_12_meses.gif)
+
 <p align="justify">Se preparó un resumen mensual compacto y un <a href="notebooks/CROCO_ChileNorte_2019_Colab_corrientes.ipynb">cuaderno reproducible en Google Colab</a> para representar la temperatura y la salinidad de la capa más próxima a la superficie durante los doce meses. El cuaderno contiene además el procesamiento de las componentes de velocidad de las salidas originales para representar la rapidez y dirección de las corrientes. El diseño cartográfico del cuaderno incorpora escalas de color, unidades, costa y nombres de ciudades del área de estudio.</p>
 
 <p align="justify">El cuaderno organiza los doce promedios mensuales en una animación y mantiene una misma escala de color para cada variable. «Superficie» se refiere a la última capa sigma del modelo, cuyo centro se encuentra próximo a la superficie oceánica. Las figuras representan campos simulados.</p>
@@ -32,6 +34,7 @@ python scripts/preparar_resumen.py RUTA_A_LOS_NETCDF data/ChileNorte_2019_promed
 
 ## Archivos
 
+- [Animación mensual de 2019](ChileNorte_2019_12_meses.gif)
 - [Cuaderno de visualización](notebooks/CROCO_ChileNorte_2019_Colab_corrientes.ipynb)
 - [Resumen mensual para Colab](data/ChileNorte_2019_promedios_mensuales.npz)
 - [Programa de preparación del resumen](scripts/preparar_resumen.py)
@@ -44,4 +47,5 @@ python scripts/preparar_resumen.py RUTA_A_LOS_NETCDF data/ChileNorte_2019_promed
 ## Agradecimientos
 
 <p align="justify">Este trabajo se desarrolló a partir de los conocimientos adquiridos en el curso «Modelación Biofísica del Océano», realizado en noviembre de 2026 en el campus Huayquique de la Universidad Arturo Prat, Iquique. Agradezco a la Dra. Odette Vergara, investigadora de la Universidad de Concepción, por la organización del curso, y a todos los profesores, incluida ella, por las clases teóricas y prácticas impartidas durante esa semana. Agradezco también al <a href="https://www.nlhpc.cl/infraestructura/">NLHPC</a> por facilitar el acceso a su infraestructura de cómputo.</p>
+
 
