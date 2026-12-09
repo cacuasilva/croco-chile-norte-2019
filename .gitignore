@@ -1,0 +1,24 @@
+# Datos originales y archivos grandes
+*.nc
+*.cdf
+*.tar
+*.tar.gz
+*.zip
+
+# Credenciales y archivos personales
+.env
+*.key
+*.pem
+*credentials*
+*.netrc
+
+# Archivos temporales
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Documentos de planificación interna
+PLAN.md
+REVISION_POSTULACIONES.md
+
